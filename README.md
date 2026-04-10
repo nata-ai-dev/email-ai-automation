@@ -27,3 +27,6 @@ Scalability: Handles hundreds of emails simultaneously without increasing headco
 Efficiency: Reduces the manual workload of support teams by up to 80%.
 
 Consistency: Ensures every customer receives a reply that matches the company's brand voice.
+
+<img width="1189" height="798" alt="image" src="https://github.com/user-attachments/assets/9a5d71a5-b8a9-4798-9fe8-e4fc97718b21" />
+
